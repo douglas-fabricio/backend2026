@@ -5,7 +5,6 @@
     Login<input type="text" id="login" name="login"><br>
     Senha<input type="password" id="senha" name="senha"><br>
     <input type="submit" value="Validar">
-
-    </form>
-    </body>
+   </form>
+ </body>
  </html>
